@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本 Fukuhara 圓編機 - 台灣總代理</title>
+    <meta name="description" content="日本 Fukuhara (福原) 圓編針織機台灣總代理，提供單面機、雙面機、電腦提花機等專業紡織設備銷售與維修服務。">
+    <!-- 引入 Bootstrap 5 CSS (用於排版美化) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- 引入 Font Awesome (圖示庫) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* 自定義 CSS 樣式 */
+        :root {
+            --fukuhara-green: #006837; /* 模擬福原綠 */
+            --dark-grey: #333;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+            color: var(--dark-grey);
+        }
+
+        /* 導航列 */
+        .navbar {
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .navbar-brand {
+            font-weight: bold;
+            color: var(--fukuhara-green) !important;
+        }
+
+        /* 主視覺 Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://placehold.co/1920x800/333/999?text=Fukuhara+Knitting+Machine') no-repeat center center/cover;
+            height: 80vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background-color: var(--fukuhara-green);
+            border-color: var(--fukuhara-green);
+        }
+        .btn-primary:hover {
+            background-color: #004d29;
+            border-color: #004d29;
+        }
+
+        /* 區塊通用設定 */
+        .section-padding {
+            padding: 80px 0;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: bold;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--fukuhara-green);
+            margin: 15px auto 0;
+        }
+
+        /* 產品卡片 */
+        .product-card {
+            transition: transform 0.3s;
+            border: none;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-img {
+            height: 250px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        /* 特色圖示 */
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--fukuhara-green);
+            margin-bottom: 20px;
+        }
+
+        /* 頁尾 */
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 導航列 -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-cogs"></i> [您的公司名稱]
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">關於我們</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">最新機型</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">技術優勢</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2" href="#contact">聯絡我們</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-4">日本工藝，織造未來</h1>
+            <p class="lead mb-5">Fukuhara (福原) 圓編針織機台灣總代理<br>極致精密度與高產能的完美結合</p>
+            <a href="#products" class="btn btn-primary btn-lg px-5 me-2">查看機型</a>
+            <a href="#contact" class="btn btn-outline-light btn-lg px-5">立即諮詢</a>
+        </div>
+    </section>
+
+    <!-- 關於我們 -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="https://placehold.co/600x400/EEE/31343C?text=About+Us+Image" alt="關於我們" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6 mt-4 mt-lg-0">
+                    <h2 class="mb-4">關於 [您的公司名稱]</h2>
+                    <p class="lead text-muted">深耕台灣紡織產業多年，致力於引進世界級的針織設備。</p>
+                    <p>作為日本 Fukuhara (福原) 在台灣的合作夥伴，我們不只是銷售機器，更提供從廠房規劃、機台安裝到售後維修的一站式服務。我們深知每一碼布的品質都至關重要，因此堅持提供原廠純正零件與經過日本培訓的技術支援。</p>
+                    <ul class="list-unstyled mt-4">
+                        <li><i class="fas fa-check-circle text-success me-2"></i> 100% 日本原裝進口</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> 專業技師團隊駐點服務</li>
+                        <li><i class="fas fa-check-circle text-success me-2"></i> 完善的備品庫存系統</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 產品介紹 -->
+    <section id="products" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">精選機型系列</h2>
+            <div class="row">
+                <!-- 單面機 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://placehold.co/400x250/DDD/333?text=Single+Jersey" class="card-img-top product-img" alt="單面機">
+                        <div class="card-body">
+                            <h5 class="card-title">單面圓編機系列</h5>
+                            <p class="card-text text-muted">V-SEC-7 / MXC-E3.2RE</p>
+                            <p class="card-text">專為高產量與高品質素面布料設計，具備卓越的穩定性，適合運動服飾量產。</p>
+                            <a href="#contact" class="btn btn-outline-dark btn-sm">索取規格表</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 雙面機 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://placehold.co/400x250/DDD/333?text=Double+Jersey" class="card-img-top product-img" alt="雙面機">
+                        <div class="card-body">
+                            <h5 class="card-title">雙面圓編機系列</h5>
+                            <p class="card-text text-muted">V-7IR / V-8IR</p>
+                            <p class="card-text">靈活多變的雙面組織結構，涵蓋羅紋 (Rib)、雙羅紋 (Interlock) 及細針距需求。</p>
+                            <a href="#contact" class="btn btn-outline-dark btn-sm">索取規格表</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 電腦提花機 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://placehold.co/400x250/DDD/333?text=Jacquard" class="card-img-top product-img" alt="電腦提花機">
+                        <div class="card-body">
+                            <h5 class="card-title">電腦提花機系列</h5>
+                            <p class="card-text text-muted">Jacquard Series</p>
+                            <p class="card-text">搭載福原先進的選針系統，實現複雜圖案與立體組織的精準織造，支援高針數。</p>
+                            <a href="#contact" class="btn btn-outline-dark btn-sm">索取規格表</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技術優勢 -->
+    <section id="features" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">為什麼選擇 Fukuhara？</h2>
+            <div class="row text-center mt-5">
+                <div class="col-md-4">
+                    <i class="fas fa-microchip feature-icon"></i>
+                    <h4>先進技術</h4>
+                    <p class="text-muted">獨家 OD-Frame 與數位選針系統，大幅減少布面瑕疵與停機時間。</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-tools feature-icon"></i>
+                    <h4>耐用工藝</h4>
+                    <p class="text-muted">日本職人精神製造，機台壽命長，在高轉速下仍保持極佳穩定性。</p>
+                </div>
+                <div class="col-md-4">
+                    <i class="fas fa-headset feature-icon"></i>
+                    <h4>在地服務</h4>
+                    <p class="text-muted">台灣代理團隊提供快速維修響應與充足的原廠零件庫存。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡我們 -->
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">聯絡我們</h2>
+            <div class="row">
+                <div class="col-lg-5 mb-4">
+                    <div class="bg-white p-4 rounded shadow-sm h-100">
+                        <h4>[您的公司名稱]</h4>
+                        <p class="mb-4">歡迎隨時聯繫我們，獲取最新報價與機台資訊。</p>
+                        <p><i class="fas fa-map-marker-alt me-2 text-success"></i> 地址：台灣新北市/台北市XXX區XXX路XXX號</p>
+                        <p><i class="fas fa-phone me-2 text-success"></i> 電話：02-XXXX-XXXX</p>
+                        <p><i class="fas fa-envelope me-2 text-success"></i> 信箱：sales@yourcompany.com.tw</p>
+                        <p><i class="fab fa-line me-2 text-success"></i> LINE ID：@yourid</p>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form class="bg-white p-4 rounded shadow-sm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">姓名 / 稱呼</label>
+                                <input type="text" class="form-control" placeholder="王經理">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">公司名稱</label>
+                                <input type="text" class="form-control" placeholder="XX紡織股份有限公司">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">聯絡電話</label>
+                            <input type="tel" class="form-control">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">需求描述</label>
+                            <textarea class="form-control" rows="4" placeholder="我對 V-SEC-7 機型感興趣，請提供報價..."></textarea>
+                        </div>
+                        <button type="button" class="btn btn-primary w-100" onclick="alert('這是一個演示網站，請配置後端郵件服務。')">發送詢價單</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2024 [您的公司名稱]. All Rights Reserved. | Authorized Agent of Fukuhara.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
